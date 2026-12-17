@@ -1,0 +1,79 @@
+ID_Kasus,Gender,Age,Occupation,Physical Activity Level,Stress Level,BMI Category,Daily Steps,Durasi_Tidur_Rata_rata,Jumlah_Observasi,Gender_Code,Age_10,Occupation_Code,Activity_10,Stress_Level,BMI_Code,Daily_Steps_1000
+1,Male,27,Software Engineer,42,6,Overweight,4200,6.1,1,2,2.7,10,4.2,6,3,4.2
+2,Male,28,Doctor,60,8,Normal,10000,6.2,2,2,2.8,2,6.0,8,1,10.0
+3,Male,28,Sales Representative,30,8,Obese,3000,5.9,2,2,2.8,7,3.0,8,4,3.0
+4,Male,28,Software Engineer,30,8,Obese,3000,5.9,1,2,2.8,10,3.0,8,4,3.0
+5,Male,29,Teacher,40,7,Obese,3500,6.3,1,2,2.9,11,4.0,7,4,3.5
+6,Male,29,Doctor,75,6,Normal,8000,7.8,4,2,2.9,2,7.5,6,1,8.0
+7,Male,29,Doctor,30,8,Normal,8000,6.033333333333334,6,2,2.9,2,3.0,8,1,8.0
+8,Female,29,Nurse,40,7,Normal Weight,4000,6.5,2,1,2.9,6,4.0,7,2,4.0
+9,Male,30,Doctor,75,6,Normal,8000,7.781818181818181,11,2,3.0,2,7.5,6,1,8.0
+10,Female,30,Nurse,35,7,Normal Weight,4100,6.4,2,1,3.0,6,3.5,7,2,4.1
+11,Female,31,Nurse,75,4,Normal Weight,6800,7.9,1,1,3.1,6,7.5,4,2,6.8
+12,Male,31,Doctor,30,8,Normal,5000,6.099999999999999,3,2,3.1,2,3.0,8,1,5.0
+13,Male,31,Doctor,75,6,Normal,8000,7.7,14,2,3.1,2,7.5,6,1,8.0
+14,Male,32,Engineer,45,3,Normal,8000,7.5,2,2,3.2,3,4.5,3,1,8.0
+15,Male,32,Doctor,30,8,Normal,5000,6.072727272727272,11,2,3.2,2,3.0,8,1,5.0
+16,Male,32,Doctor,75,6,Normal,8000,7.666666666666667,3,2,3.2,2,7.5,6,1,8.0
+17,Male,32,Accountant,50,6,Normal Weight,7000,7.2,1,2,3.2,1,5.0,6,2,7.0
+18,Male,33,Doctor,30,8,Normal,5000,6.036363636363637,11,2,3.3,2,3.0,8,1,5.0
+19,Female,33,Scientist,50,6,Overweight,5500,6.2,2,1,3.3,9,5.0,6,3,5.5
+20,Female,34,Scientist,32,8,Overweight,5200,5.8,2,1,3.4,9,3.2,8,3,5.2
+21,Male,35,Teacher,40,5,Overweight,5600,6.7,2,2,3.5,11,4.0,5,3,5.6
+22,Male,35,Software Engineer,60,5,Normal Weight,8000,7.5,2,2,3.5,10,6.0,5,2,8.0
+23,Female,35,Accountant,60,4,Normal,7000,7.2,1,1,3.5,1,6.0,4,1,7.0
+24,Male,35,Engineer,60,4,Normal,5000,7.266666666666667,6,2,3.5,3,6.0,4,1,5.0
+25,Male,35,Lawyer,60,5,Obese,3300,7.4,1,2,3.5,4,6.0,5,4,3.3
+26,Female,36,Accountant,60,4,Normal,7000,7.15,4,1,3.6,1,6.0,4,1,7.0
+27,Female,36,Teacher,60,4,Normal,7000,7.166666666666667,6,1,3.6,11,6.0,4,1,7.0
+28,Male,36,Teacher,35,7,Overweight,4800,6.6,2,2,3.6,11,3.5,7,3,4.8
+29,Female,37,Nurse,42,6,Overweight,4200,6.1,1,1,3.7,6,4.2,6,3,4.2
+30,Male,37,Engineer,70,4,Normal Weight,7000,7.8,2,2,3.7,3,7.0,4,2,7.0
+31,Male,37,Lawyer,60,5,Normal,8000,7.400000000000001,3,2,3.7,4,6.0,5,1,8.0
+32,Female,37,Accountant,60,4,Normal,7000,7.200000000000001,13,1,3.7,1,6.0,4,1,7.0
+33,Female,37,Nurse,60,4,Normal Weight,8000,7.5,1,1,3.7,6,6.0,4,2,8.0
+34,Male,38,Lawyer,60,5,Normal,8000,7.2272727272727275,11,2,3.8,4,6.0,5,1,8.0
+35,Female,38,Accountant,60,4,Normal,7000,7.1,8,1,3.8,1,6.0,4,1,7.0
+36,Female,38,Lawyer,60,5,Obese,3300,7.4,1,1,3.8,4,6.0,5,4,3.3
+37,Male,39,Lawyer,60,5,Normal,8000,7.2,11,2,3.9,4,6.0,5,1,8.0
+38,Male,39,Engineer,40,7,Overweight,4000,6.5,1,2,3.9,3,4.0,7,3,4.0
+39,Female,39,Lawyer,50,6,Normal Weight,5500,6.9,1,1,3.9,4,5.0,6,2,5.5
+40,Female,39,Accountant,80,3,Normal Weight,7500,8.0,2,1,3.9,1,8.0,3,2,7.5
+41,Female,40,Accountant,55,6,Normal Weight,7300,7.2,2,1,4.0,1,5.5,6,2,7.3
+42,Male,40,Lawyer,90,5,Normal,8000,7.9,2,2,4.0,4,9.0,5,1,8.0
+43,Male,41,Lawyer,90,5,Normal,8000,7.655555555555556,9,2,4.1,4,9.0,5,1,8.0
+44,Male,41,Engineer,70,6,Normal Weight,6200,7.3,1,2,4.1,3,7.0,6,2,6.2
+45,Male,41,Lawyer,55,6,Overweight,6000,7.1,2,2,4.1,4,5.5,6,3,6.0
+46,Male,42,Salesperson,45,7,Overweight,6000,6.5,1,2,4.2,8,4.5,7,3,6.0
+47,Male,42,Lawyer,90,5,Normal,8000,7.8,6,2,4.2,4,9.0,5,1,8.0
+48,Female,42,Teacher,45,7,Overweight,5000,6.8,2,1,4.2,11,4.5,7,3,5.0
+49,Female,43,Teacher,45,4,Overweight,6000,6.7,3,1,4.3,11,4.5,4,3,6.0
+50,Male,43,Salesperson,45,7,Overweight,6000,6.476923076923077,13,2,4.3,8,4.5,7,3,6.0
+51,Male,43,Engineer,90,5,Normal,8000,7.76875,16,2,4.3,3,9.0,5,1,8.0
+52,Male,43,Engineer,47,7,Normal Weight,6800,6.9,1,2,4.3,3,4.7,7,2,6.8
+53,Male,43,Engineer,75,4,Overweight,6800,7.6,1,2,4.3,3,7.5,4,3,6.8
+54,Female,44,Teacher,45,4,Overweight,6000,6.5636363636363635,11,1,4.4,11,4.5,4,3,6.0
+55,Male,44,Salesperson,45,7,Overweight,6000,6.344444444444445,18,2,4.4,8,4.5,7,3,6.0
+56,Male,44,Engineer,45,7,Overweight,5000,6.8,1,2,4.4,3,4.5,7,3,5.0
+57,Female,45,Teacher,30,6,Overweight,6000,6.8,2,1,4.5,11,3.0,6,3,6.0
+58,Female,45,Teacher,45,4,Overweight,6000,6.5636363636363635,11,1,4.5,11,4.5,4,3,6.0
+59,Female,45,Manager,55,5,Overweight,5500,6.9,1,1,4.5,5,5.5,5,3,5.5
+60,Male,48,Doctor,65,5,Obese,3500,7.3,2,2,4.8,2,6.5,5,4,3.5
+61,Female,48,Nurse,90,8,Overweight,10000,5.9,1,1,4.8,6,9.0,8,3,10.0
+62,Female,49,Nurse,90,8,Overweight,10000,6.133333333333334,9,1,4.9,6,9.0,8,3,10.0
+63,Male,49,Doctor,85,3,Obese,3700,8.1,2,2,4.9,2,8.5,3,4,3.7
+64,Female,50,Nurse,90,8,Overweight,10000,6.042105263157895,19,1,5.0,6,9.0,8,3,10.0
+65,Female,50,Engineer,30,3,Normal,5000,8.3,1,1,5.0,3,3.0,3,1,5.0
+66,Female,51,Engineer,30,3,Normal,5000,8.5,4,1,5.1,3,3.0,3,1,5.0
+67,Female,51,Nurse,55,6,Normal Weight,6000,7.1,1,1,5.1,6,5.5,6,2,6.0
+68,Female,51,Nurse,90,8,Overweight,10000,6.066666666666666,3,1,5.1,6,9.0,8,3,10.0
+69,Female,52,Accountant,45,7,Overweight,6000,6.566666666666666,6,1,5.2,1,4.5,7,3,6.0
+70,Female,52,Engineer,30,3,Normal,5000,8.4,3,1,5.2,3,3.0,3,1,5.0
+71,Female,53,Engineer,30,3,Normal,5000,8.423529411764706,17,1,5.3,3,3.0,3,1,5.0
+72,Female,54,Engineer,30,3,Normal,5000,8.414285714285715,7,1,5.4,3,3.0,3,1,5.0
+73,Female,55,Nurse,75,4,Overweight,5000,8.1,2,1,5.5,6,7.5,4,3,5.0
+74,Female,56,Doctor,90,3,Normal Weight,10000,8.2,2,1,5.6,2,9.0,3,2,10.0
+75,Female,57,Nurse,75,3,Overweight,7000,8.155555555555555,9,1,5.7,6,7.5,3,3,7.0
+76,Female,58,Nurse,75,3,Overweight,7000,8.0,6,1,5.8,6,7.5,3,3,7.0
+77,Female,59,Nurse,75,3,Overweight,7000,8.09375,16,1,5.9,6,7.5,3,3,7.0
+78,Female,35,Nurse,45,5,Normal,6500,6.985892072847137,1,1,3.5,6,4.5,5,1,6.5
